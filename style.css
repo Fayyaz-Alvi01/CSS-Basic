@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.boxmodel-2{
+    margin-top: 50px;
+    margin-left: 20px;
+    padding: 70px;
+}
+.box{   
+    color: blueviolet;
+    border: 1px solid black;
+    background-color: aqua;
+    margin: 5px;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    padding-top: 90px;
+}
+.boxmodel-1{
+    margin-top: 50px;
+    margin-left: 20px;
+    padding: 70px;
+    width: 50vh;
+}
+/* CSS Units understading CSS */
+.main{
+    display: flex;
+    margin: 40px;   
+}
+.px{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    border: 1px solid brown;
+    margin: 20px;
+}
+.percentage{
+    width: 35%;
+    height: 200px;
+    background-color: blanchedalmond;
+    border: 1px solid brown;
+    margin: 20px;
+}
+.viewport{
+    width: 60vh;
+    height: 200px;
+    background-color: cadetblue;
+    border: 1px solid brown;
+    margin: 20px;
+}
+/* CSS Positioning */
+.parent{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    color: red;
+    text-align: center;
+    padding: 90px 80px;
+    border: 1px solid brown;
+}
+.child{
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    padding-top:23px ;
+    background-color: bisque;
+    border: 1px solid brown;
+    top: 20px;
+    right: 50px;
+}
+.fixed{
+    width: 100px;
+    height: 50px;
+    position: fixed;
+    text-align: center;
+    padding-top: 10px;
+    color: white;
+    background-color: chartreuse;
+    border: 1px solid chartreuse;
+    bottom: 50px;
+    right: 20px;
+}
+/* Display and Flex-box */
+.block{
+    display: block;
+}
+.inline{
+  display: inline-block;
+}
+.inlinieblock{
+    display: inline-block;
+}
+/* Navbar */
+.navbar{
+    width: 100%;
+    height: 3rem;
+    padding: 12px;
+    background-color: chartreuse;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+}
+.pages{
+    display: flex;
+}
+.button{
+  width: 3rem;
+  height: 1.4rem;
+  background-color: blue;
+  color: white;
+  border: 1px solid blue;
+  margin-left:1rem ;
+}
+
